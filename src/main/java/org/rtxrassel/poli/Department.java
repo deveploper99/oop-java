@@ -21,16 +21,26 @@ public class Department {
     }
 
     public void getAllStudent(){
-        for (Student s :students){
-            s.displayInfo();
-            System.out.println("==============================");
+//        for (Student s :students){
+//            s.displayInfo();
+//            System.out.println("==============================");
+//        }
+
+        for (int i = 0; i<students.size();i++){
+            students.get(i).displayInfo();
+            System.out.println("==================================");
         }
     }
 
 
     public void getAllTeacher(){
-        for (Teacher t : teachers){
-            t.displayInfo();
+//        for (Teacher t : teachers){
+//            t.displayInfo();
+//            System.out.println("==================================");
+//        }
+
+        for (int i=0; i<students.size(); i++){
+            students.get(i).displayInfo();
             System.out.println("==================================");
         }
     }

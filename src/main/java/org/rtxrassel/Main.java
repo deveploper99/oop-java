@@ -19,6 +19,17 @@ public class Main {
 //        System.out.println("cst er student list"+person.displayInfo());
 
 
+        //===========Enhanced For Loop==========
+
+        int[] numbers = {23,55,454,232,64,67,43,64,};
+        for(int n: numbers){
+            System.out.println(n);
+
+        }
+
+        System.out.println("==============================");
+
+
         Department computer = new Department("Computer");
         Student s1 = new Student("Rassel Hassan",234,"Computer",7,5000);
         Student s2 = new Student("Rakib Hassan",34534,"Computer",7,5000);
